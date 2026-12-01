@@ -58,21 +58,7 @@ Use these two measures to explain or challenge the cluster profiles. For example
 
 **Decision after reviewing the results:** Use quarterly GDP or monthly inflation only if knowing when conditions changed would clarify a material finding. The annual comparison is the starting point. Keep growth and inflation as context alongside the cluster inputs.
 
-## 6. Optional extension: oil stress test
-
-Use the common market-data window from **2016 onward**. Average daily global Geopolitical Risk Index values by week. Flag weeks above the **95th percentile** of that historical window. Use the first qualifying week to start a **four-week episode**, count overlapping spikes once, and report every qualifying episode with enough data to measure returns. Label this a retrospective study and check whether the findings hold with an eight-week window.
-
-Compare episodes when **Brent rose** with those when it was **flat or fell**. For each country, look at:
-
-- Net oil imports relative to domestic oil consumption, to understand the economy’s exposure.
-- The ETF’s energy-sector weight, to understand what the equity holding is exposed to. Label the date of the holdings data and distinguish present-day holdings from holdings during historical episodes.
-- The ETF’s USD return, its return relative to a broad global equity benchmark, and its contribution to the portfolio’s gain or loss. Where useful, compare the same index in local currency and USD to see the currency effect.
-
-Look for patterns across episodes. Report the number of episodes in each group and treat one-off findings or small samples cautiously. Use country-specific monthly GPR only if it helps explain a particular episode.
-
-Keep **2024 chip imports as a share of GDP** visible in the country table. This measures the scale of chip imports. A supplier-specific stress scenario also needs trade by supplier and evidence linking the disruption to ETF holdings. Revisit gold only after the oil test identifies a loss we want to hedge. If we reach that stage, compare the original portfolio with versions that shift 5% to gold and 5% to cash.
-
-## 7. Test the portfolio allocation
+## 6. Test the portfolio allocation
 
 Start with the ten-year ETF tangency portfolio at 50% mean shrinkage. Use the latest state assignments to identify State C holdings and test portfolio caps of 55%, 50%, and 45%. Keep the historical inputs, objective, and individual 20% country limits fixed.
 
